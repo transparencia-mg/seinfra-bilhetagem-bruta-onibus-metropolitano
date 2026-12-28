@@ -1,0 +1,20 @@
+{
+  "fields": [
+    {"name": "id_veiculo", "type": "integer", "title": "Identificador do veículo", "description": "Identificador interno do veículo no SBE."},
+    {"name": "id_linha", "type": "integer", "title": "Identificador da linha", "description": "Identificador interno da linha no SBE."},
+    {"name": "cod_linha", "type": "string", "title": "Código da linha", "description": "Código da linha. Ex.: 3721."},
+    {"name": "tarifa_linha", "type": "number", "title": "Tarifa da linha", "description": "Valor da tarifa vigente da linha, em reais. Separador decimal: ponto."},
+    {"name": "id_viagem", "type": "integer", "title": "Identificador da viagem", "description": "Identificador da viagem no SBE."},
+    {"name": "sentido_viagem", "type": "integer", "title": "Sentido da viagem", "description": "Sentido da viagem. 0 = ida; 1 = volta."},
+    {"name": "data_viagem", "type": "date", "title": "Data da viagem", "description": "Data de realização da viagem (AAAA-MM-DD)."},
+    {"name": "hora_inicio_viagem", "type": "time", "format": "%H:%M:%S", "title": "Início da viagem", "description": "Horário de início da viagem (hh:mm:ss)."},
+    {"name": "hora_fim_viagem", "type": "time", "format": "%H:%M:%S", "title": "Fim da viagem", "description": "Horário de término da viagem (hh:mm:ss)."},
+    {"name": "tipo_uso", "type": "string", "title": "Tipo de uso", "description": "Tipo de transação registrada no validador. Ex.: DEBITO UTILIZACAO; INTEGRACAO; GRATUIDADE; PAGTO. DINHEIRO."},
+    {"name": "tipo_cartao", "type": "string", "title": "Tipo de cartão", "description": "Categoria do cartão/embarque registrada no validador. Ex.: NORMAL - VT EMPRESA; NORMAL - CARTÃO SÊNIOR."},
+    {"name": "id_cartao", "type": "string", "title": "Código anonimizado do cartão", "description": "Código não reversível do cartão (20 caracteres). O mesmo cartão tem o mesmo código dentro de cada publicação mensal; o código muda entre publicações."},
+    {"name": "data_hora_uso", "type": "datetime", "format": "%Y-%m-%dT%H:%M:%S", "title": "Data e hora da validação", "description": "Data e hora da validação no validador."},
+    {"name": "valor_pago", "type": "number", "title": "Valor pago", "description": "Valor debitado na validação, em reais. Separador decimal: ponto."},
+    {"name": "estado_viagem", "type": "string", "title": "Estado da viagem", "description": "Descrição do estado da viagem. Ex.: COMERCIAL/SUSPENSO."}
+  ],
+  "missingValues": [""]
+}
