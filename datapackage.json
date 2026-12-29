@@ -39,6 +39,21 @@
       "id": "1585ec08-1615-4e56-a941-4525501e0812"
     },
     {
+      "name": "bilhetagem-2026-10-02-a-2026-10-04",
+      "path": "data/bilhetagem-bruta-onibus-metropolitano-2026-10-02-a-2026-10-04.csv.gz",
+      "title": "Bilhetagem - 02/10/2026 a 04/10/2026 (sexta a domingo)",
+      "description": "Validações nos ônibus metropolitanos de 02/10/2026 a 04/10/2026 (sexta, sábado e domingo). CSV compactado (.gz), separador ';', UTF-8.",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "compression": "gz",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": "schema.json",
+      "dialect": "dialect.json",
+      "hash": "sha256:c8ef9be35ef74bb024558fcc1e049a2e91a56b7fa9d0d77e43e47b6d4c7bf3c7",
+      "id": "af814c8e-d6ff-4b9e-a217-971679e84891"
+    },
+    {
       "name": "bilhetagem-2026-11-27-a-2026-11-29",
       "path": "data/bilhetagem-bruta-onibus-metropolitano-2026-11-27-a-2026-11-29.csv.gz",
       "title": "Bilhetagem - 27/11/2026 a 29/11/2026 (sexta a domingo)",
