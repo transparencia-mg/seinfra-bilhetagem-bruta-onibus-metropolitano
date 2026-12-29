@@ -113,7 +113,7 @@ def main():
     ap.add_argument("--manter", action="store_true", help="não apaga o arquivo recebido da pasta data/")
     ap.add_argument("--substituir", action="store_true", help="refaz dias que já têm arquivo preparado")
     ap.add_argument("--forcar", action="store_true",
-                    help=f"grava mesmo com mais de {LIMITE_PROBLEMAS:.0%} de linhas com problema de formato")
+                    help=f"grava mesmo com mais de {LIMITE_PROBLEMAS:.0%}% de linhas com problema de formato")
     args = ap.parse_args()
 
     pasta = RAIZ / "data"

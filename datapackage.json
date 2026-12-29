@@ -1,0 +1,53 @@
+{
+  "profile": "data-package",
+  "name": "bilhetagem-bruta-onibus-metropolitano",
+  "title": "Bilhetagem Bruta – Ônibus Metropolitano",
+  "description": "Validações registradas nos validadores embarcados dos ônibus do transporte coletivo metropolitano da RMBH. Segunda a quinta, um arquivo por dia; sexta a domingo, um arquivo só.",
+  "owner_org": "secretaria-de-estado-de-infraestrutura-e-mobilidade-de-minas-gerais-seinfra",
+  "keywords": [
+    "bilhetagem",
+    "validações",
+    "demanda",
+    "ônibus metropolitano",
+    "RMBH",
+    "transporte coletivo"
+  ],
+  "private": "true",
+  "state": "active",
+  "version": "0.1.0",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "resources": [
+    {
+      "name": "bilhetagem-2026-11-27-a-2026-11-29",
+      "path": "data/bilhetagem-bruta-onibus-metropolitano-2026-11-27-a-2026-11-29.csv.gz",
+      "title": "Bilhetagem - 27/11/2026 a 29/11/2026 (sexta a domingo)",
+      "description": "Validações nos ônibus metropolitanos de 27/11/2026 a 29/11/2026 (sexta, sábado e domingo). CSV compactado (.gz), separador ';', UTF-8.",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "compression": "gz",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": "schema.json",
+      "dialect": "dialect.json",
+      "hash": "sha256:4e22b968fe8d7159edb8e693965b997cde3f4f8f27ceb4674acecacf7b9d7642",
+      "id": "d9eb0b8c-517c-4cb5-b5f4-450bb5da3ef4"
+    },
+    {
+      "name": "lista-de-arquivos",
+      "path": "data/lista-de-arquivos.txt",
+      "title": "Lista de arquivos (para baixar vários dias de uma vez)",
+      "description": "Link de todos os arquivos, um por linha. Veja na descrição do conjunto como usar.",
+      "profile": "data-resource",
+      "format": "txt",
+      "mediatype": "text/plain",
+      "encoding": "utf-8",
+      "id": "d31944be-9a5f-49f8-a56f-f69ef7dc517a"
+    }
+  ]
+}

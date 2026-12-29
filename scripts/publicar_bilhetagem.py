@@ -33,6 +33,7 @@ import hashlib
 import json
 import os
 import re
+import shutil
 import subprocess
 import sys
 import time
@@ -182,7 +183,10 @@ def dpckan(*args):
     """Roda o dpckan com o datapackage.json da raiz. Devolve True se deu certo."""
     env = dict(os.environ, CKAN_HOST=HOST, CKAN_KEY=KEY or "")
     cmd = ["dpckan", "--datapackage", "datapackage.json", "--exit-code", *args]
-    return subprocess.run(cmd, cwd=RAIZ, env=env).returncode == 0
+    ok = subprocess.run(cmd, cwd=RAIZ, env=env).returncode == 0
+    # o dpckan apaga a pasta temp/ com 'rm -rf', que não existe no Windows: apaga aqui
+    shutil.rmtree(RAIZ / "temp", ignore_errors=True)
+    return ok
 
 
 def recursos_no_portal():
