@@ -4,11 +4,11 @@ Os dados são extraídos do Sistema de Bilhetagem Eletrônica (SBE) e consolidad
 
 ## Quais dias são publicados
 
-Todo mês são publicados **sexta, sábado e domingo** de uma semana sem feriado:
+Todo mês são publicados **sexta, sábado e domingo** de uma semana sem feriado, os mesmos dias do conjunto [GPS dos ônibus metropolitanos da RMBH](https://dados.mg.gov.br/dataset/gps-onibus-metropolitano):
 
 - a semana da **3ª sexta-feira do mês**;
-- se essa semana (de segunda a domingo) tiver feriado, a **semana anterior**;
-- se a anterior também tiver, a semana sem feriado **mais próxima** da 3ª, dentro do mês.
+- se essa semana (de segunda a domingo) tiver feriado ou não tiver dados completos em alguma das duas bases, a **semana anterior**;
+- se a anterior também não servir, a semana válida **mais próxima** da 3ª, dentro do mês.
 
 São considerados os feriados de Belo Horizonte, incluindo Carnaval e Corpus Christi.
 
@@ -69,3 +69,6 @@ duckdb.sql(f"""
 
 - Valores em reais com **ponto** como separador decimal.
 - As validações de um mesmo dia podem vir de viagens iniciadas no dia anterior.
+- **Janeiro a abril de 2026:** nesse período o SBE ainda não enviava algumas informações, que passaram a ser recebidas depois de ajustes no sistema:
+  - `estado_viagem` está **em branco** em todas as viagens;
+  - `tipo_cartao` traz só o tipo da transação (**NORMAL** ou **INTEGRATION**), sem a categoria do cartão (ex.: VT EMPRESA, CARTÃO SÊNIOR), recebida nos meses posteriores.
